@@ -1,0 +1,25 @@
+# Generated outputs (created when the script runs)
+My Model/Results_CreditScoring.xlsx
+My Model/Figures/
+
+# MATLAB autosave and temp files
+*.asv
+*.m~
+*.autosave
+slprj/
+octave-workspace
+
+# Windows
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
+
+# macOS
+.DS_Store
+.AppleDouble
+
+# VS Code
+.vscode/
+
+# Claude Code
+.claude/settings.local.json
